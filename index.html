@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="bg">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LUXPARAPETI | Премиум системи и конструкции</title>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <style>
+        :root {
+            --bg-light: #fdfbf7;
+            --bg-card: #ffffff;
+            --accent: #8e6c4f;
+            --text-main: #1a1a1a;
+            --text-muted: #555555;
+            --white: #ffffff;
+            --transition-soft: all 0.5s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        html { font-size: 62.5%; scroll-behavior: smooth; }
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            background-color: var(--bg-light);
+            color: var(--text-main);
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        /* Индикатор прокрутки */
+        #progress-container { position: fixed; top: 0; width: 100%; height: 4px; z-index: 2000; }
+        #progress-bar { height: 100%; background: var(--accent); width: 0%; }
+
+        /* Анимированный фон */
+        .bg-mesh {
+            position: fixed; top: 0; left: 0; width: 100%; height: 100%; z-index: -1;
+            background: radial-gradient(circle at 50% 50%, rgba(142, 108, 79, 0.03) 0%, transparent 50%);
+            animation: meshMove 15s infinite alternate ease-in-out;
+        }
+        @keyframes meshMove {
+            0% { transform: scale(1) translate(0, 0); }
+            100% { transform: scale(1.2) translate(5%, 5%); }
+        }
+
+        /* Типографика */
+        h1 { font-size: clamp(4rem, 8vw, 7rem); font-weight: 700; line-height: 1.1; letter-spacing: -2px; margin-bottom: 2rem; }
+        h2 { font-size: clamp(3rem, 5vw, 4.5rem); font-weight: 700; margin-bottom: 1.5rem; letter-spacing: -1px; text-align: center; }
+        p { font-size: 1.8rem; color: var(--text-muted); }
+
+        /* Шапка */
+        header { position: fixed; top: 0; width: 100%; padding: 2.5rem 0; z-index: 1000; transition: var(--transition-soft); }
+        header.scrolled { background: rgba(255, 255, 255, 0.85); backdrop-filter: blur(15px); padding: 1.5rem 0; box-shadow: 0 4px 30px rgba(0,0,0,0.03); }
+        .nav-container { max-width: 1400px; margin: 0 auto; display: flex; justify-content: space-between; align-items: center; padding: 0 40px; }
+        .logo { font-size: 2.2rem; font-weight: 700; text-transform: uppercase; color: var(--text-main); text-decoration: none; }
+        .logo span { color: var(--accent); }
+        .nav-links a { margin-left: 25px; text-decoration: none; font-size: 1.3rem; font-weight: 600; color: var(--text-main); text-transform: uppercase; transition: 0.3s; }
+        .nav-links a:hover { color: var(--accent); }
+
+        /* Hero секция */
+        .hero { height: 100vh; display: flex; align-items: center; justify-content: center; position: relative; overflow: hidden; color: var(--white); text-align: center; }
+        .hero-bg {
+            position: absolute; top: 0; left: 0; width: 100%; height: 120%;
+            background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('edited-image.jpg') center/cover no-repeat;
+            z-index: -1; will-change: transform;
+        }
+        .hero-content { max-width: 1000px; padding: 0 20px; }
+
+        /* Кнопки */
+        .btn {
+            position: relative; display: inline-block; padding: 2rem 4rem; background: var(--accent); color: var(--white);
+            text-decoration: none; font-weight: 700; font-size: 1.6rem; overflow: hidden; transition: var(--transition-soft); border: none; cursor: pointer;
+        }
+        .btn:hover { transform: translateY(-5px); box-shadow: 0 20px 40px rgba(142, 108, 79, 0.3); }
+
+        /* Сетки и секции */
+        section { padding: 12rem 0; }
+        .container { max-width: 1400px; margin: 0 auto; padding: 0 40px; }
+        .grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 30px; }
+        .grid-4 { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; }
+
+        .card { background: var(--bg-card); padding: 4rem; transition: var(--transition-soft); border: 1px solid rgba(0,0,0,0.03); height: 100%; }
+        .card:hover { transform: translateY(-10px); box-shadow: 0 30px 60px rgba(0,0,0,0.05); }
+        .card h3 { font-size: 2.2rem; margin-bottom: 1.5rem; color: var(--accent); }
+        .card p { font-size: 1.6rem; }
+
+        /* Галерея */
+        .gallery-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 15px; margin-top: 5rem; }
+        .gallery-item { 
+            height: 300px; overflow: hidden; position: relative; border-radius: 4px; cursor: pointer;
+            background: #eee;
+        }
+        .gallery-item img { 
+            width: 100%; height: 100%; object-fit: cover; transition: var(--transition-soft); 
+        }
+        .gallery-item:hover img { transform: scale(1.1); }
+        .gallery-item::after {
+            content: '+'; position: absolute; top: 0; left: 0; width: 100%; height: 100%;
+            background: rgba(142, 108, 79, 0.6); color: white; display: flex; align-items: center;
+            justify-content: center; font-size: 4rem; opacity: 0; transition: 0.3s;
+        }
+        .gallery-item:hover::after { opacity: 1; }
+
+        /* Блок Производство/Качество */
+        .usp-section { background: var(--text-main); color: var(--white); }
+        .usp-section h2 { color: var(--white); margin-bottom: 6rem; }
+        .usp-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 50px; text-align: center; }
+        .usp-item h3 { font-size: 2.4rem; margin-bottom: 1rem; color: var(--accent); }
+        .usp-item p { color: #ccc; }
+
+        /* Контакты */
+        .contact-info-block { display: grid; grid-template-columns: repeat(2, 1fr); gap: 3rem; width: 100%; max-width: 900px; margin: 5rem auto 0; }
+        .info-item { text-align: center; padding: 3rem; background: rgba(142, 108, 79, 0.05); }
+        .info-item h4 { font-size: 1.4rem; text-transform: uppercase; color: var(--accent); margin-bottom: 1rem; }
+        
+        #backToTop {
+            position: fixed; bottom: 40px; right: 40px; width: 60px; height: 60px; background: var(--accent);
+            color: white; border-radius: 50%; display: flex; align-items: center; justify-content: center;
+            font-size: 2.4rem; cursor: pointer; opacity: 0; visibility: hidden; transition: var(--transition-soft); z-index: 1000;
+        }
+        #backToTop.show { opacity: 1; visibility: visible; }
+
+        footer { background: #111; color: #fff; padding: 6rem 0; text-align: center; font-size: 1.4rem; }
+
+        @media (max-width: 992px) {
+            .grid-3, .usp-grid { grid-template-columns: 1fr; }
+            .grid-4 { grid-template-columns: repeat(2, 1fr); }
+            .nav-links { display: none; }
+        }
+    </style>
+</head>
+<body>
+
+    <div id="progress-container"><div id="progress-bar"></div></div>
+    <div class="bg-mesh"></div>
+
+    <header id="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">LUX<span>PARAPETI</span></a>
+            <nav class="nav-links">
+                <a href="#services">Услуги</a>
+                <a href="#systems">Парапети</a>
+                <a href="#gallery">Галерия</a>
+                <a href="#usp">Защо нас</a>
+                <a href="#contacts">Контакти</a>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="hero-bg" id="heroBg"></div>
+        <div class="hero-content" data-aos="fade-up" data-aos-duration="1500">
+            <h1>Всичко за вашия обект на едно място</h1>
+            <p style="color: white; margin-bottom: 4rem; opacity: 0.9;">От парапети и навеси до роллетни врати и дограма</p>
+            <a href="#contacts" class="btn">Заяви безплатна консултация</a>
+        </div>
+    </section>
+
+    <section id="services">
+        <div class="container">
+            <h2 data-aos="fade-up">Комплексни решения</h2>
+            <div class="grid-3">
+                <div class="card" data-aos="fade-up" data-aos-delay="100">
+                    <h3>Навеси</h3>
+                    <p>Проектиране и изработка на навеси с всякаква сложност — поликарбонат, стъкло или метал. Идеални за тераси и входове.</p>
+                </div>
+                <div class="card" data-aos="fade-up" data-aos-delay="200">
+                    <h3>Окна и Ролетки</h3>
+                    <p>Професионален монтаж на дограма и външни ролетни щори за максимална изолация и сигурност на вашия дом.</p>
+                </div>
+                <div class="card" data-aos="fade-up" data-aos-delay="300">
+                    <h3>Гаражни Врати</h3>
+                    <p>Ролетни врати за гаражи с висококачествена автоматика. Бързина, безшумност и дълготрайност.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="systems" style="background: #f9f7f2;">
+        <div class="container">
+            <h2 data-aos="fade-up">Професионални Парапети</h2>
+            <p style="text-align: center; max-width: 800px; margin: 0 auto 5rem;">Предлагаме широка гама от парапети, подходящи за стълбища, тераси и <strong>ограждения за басейни</strong>.</p>
+            <div class="grid-4">
+                <div class="card" data-aos="zoom-in" data-aos-delay="100">
+                    <h3>Стекляни</h3>
+                    <p>Безпрофилни системи за луксозен вид и панорамна гледка.</p>
+                </div>
+                <div class="card" data-aos="zoom-in" data-aos-delay="200">
+                    <h3>Алуминиеви</h3>
+                    <p>Леки, здрави и неръждаеми. Голямо разнообразие от цветове.</p>
+                </div>
+                <div class="card" data-aos="zoom-in" data-aos-delay="300">
+                    <h3>Иноксови</h3>
+                    <p>Висококачествена неръждаема стомана за вечна употреба.</p>
+                </div>
+                <div class="card" data-aos="zoom-in" data-aos-delay="400">
+                    <h3>Метални</h3>
+                    <p>Класически и ковани решения за здравина и стил.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="gallery">
+        <div class="container">
+            <h2 data-aos="fade-up">Галерия проекти</h2>
+            <div class="gallery-grid">
+                <div class="gallery-item" data-aos="fade-up"><img src="https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=600&q=80" alt="Проект 1"></div>
+                <div class="gallery-item" data-aos="fade-up" data-aos-delay="100"><img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=600&q=80" alt="Проект 2"></div>
+                <div class="gallery-item" data-aos="fade-up" data-aos-delay="200"><img src="https://images.unsplash.com/photo-1600607686527-6fb886090705?auto=format&fit=crop&w=600&q=80" alt="Проект 3"></div>
+                <div class="gallery-item" data-aos="fade-up"><img src="https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?auto=format&fit=crop&w=600&q=80" alt="Проект 4"></div>
+                <div class="gallery-item" data-aos="fade-up" data-aos-delay="100"><img src="https://images.unsplash.com/photo-1600573472591-ee6b68d14c68?auto=format&fit=crop&w=600&q=80" alt="Проект 5"></div>
+                <div class="gallery-item" data-aos="fade-up" data-aos-delay="200"><img src="https://images.unsplash.com/photo-1584622650111-993a426fbf0a?auto=format&fit=crop&w=600&q=80" alt="Проект 6"></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="usp" class="usp-section">
+        <div class="container">
+            <h2 data-aos="fade-up">Защо да изберете нас?</h2>
+            <div class="usp-grid">
+                <div class="usp-item" data-aos="fade-right">
+                    <h3>Собствено производство</h3>
+                    <p>Разполагаме с модерна база, което ни позволява да контролираме всеки етап от изработката.</p>
+                </div>
+                <div class="usp-item" data-aos="fade-up">
+                    <h3>Високо качество</h3>
+                    <p>Използваме само сертифицирани материали и прецизен монтаж с гаранция.</p>
+                </div>
+                <div class="usp-item" data-aos="fade-left">
+                    <h3>Отлични цени</h3>
+                    <p>Като директен производител, предлагаме най-конкурентните цени на пазара без посредници.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contacts">
+        <div class="container">
+            <div style="text-align: center;" data-aos="fade-up">
+                <h2 style="font-size: clamp(4rem, 8vw, 7rem); margin-bottom: 2rem;">Безплатна консултация</h2>
+                <div style="display: flex; flex-direction: column; align-items: center; gap: 4rem; margin-top: 5rem;">
+                    <a href="tel:0881234567" class="btn" style="font-size: 2.8rem; padding: 2.5rem 6rem; letter-spacing: 2px;">088-123-45-67</a>
+                    <div class="contact-info-block">
+                        <div class="info-item"><h4>Емейл</h4><p>luxparapeti@gmail.com</p></div>
+                        <div class="info-item"><h4>Работно време</h4><p>08:00 – 17:00</p></div>
+                        <div class="info-item" style="grid-column: span 2;"><h4>Адрес</h4><p>София, ж.к Сухата река, 1</p></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>© 2026 LUXPARAPETI. Всички права запазени. Дизайн и качество без компромиси.</p>
+    </footer>
+
+    <div id="backToTop">↑</div>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init({ once: true });
+
+        window.onscroll = function() {
+            let winScroll = document.body.scrollTop || document.documentElement.scrollTop;
+            let height = document.documentElement.scrollHeight - document.documentElement.clientHeight;
+            let scrolled = (winScroll / height) * 100;
+            document.getElementById("progress-bar").style.width = scrolled + "%";
+
+            const navbar = document.getElementById("navbar");
+            const backToTop = document.getElementById("backToTop");
+            const heroBg = document.getElementById("heroBg");
+            
+            if (winScroll > 100) {
+                navbar.classList.add("scrolled");
+                backToTop.classList.add("show");
+            } else {
+                navbar.classList.remove("scrolled");
+                backToTop.classList.remove("show");
+            }
+
+            if (heroBg) heroBg.style.transform = `translateY(${winScroll * 0.4}px)`;
+        };
+
+        document.getElementById("backToTop").onclick = function() {
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        };
+    </script>
+</body>
+</html>
