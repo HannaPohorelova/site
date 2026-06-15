@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Эскиз — декоративные веточки по углам</title>
+<style>
+  :root {
+    --bg: #F7F4EF;
+    --surface: #EDEAE3;
+    --graphite: #252521;
+    --sage: #7A8C6E;
+    --terracotta: #B85E48;
+    --text: #2C2B27;
+    --muted: #8A8880;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: 'Segoe UI', system-ui, sans-serif; color: var(--text); background: var(--bg); }
+  .page-head { text-align: center; padding: 40px 20px 24px; }
+  .page-head h1 { font-size: 1.5rem; font-weight: 600; color: var(--graphite); }
+  .page-head p { color: var(--muted); margin-top: 8px; font-size: .95rem; }
+
+  /* Универсальная декорируемая секция */
+  .deco {
+    position: relative;
+    overflow: hidden;
+    max-width: 760px;
+    margin: 0 auto 40px;
+    padding: 64px 56px;
+    border-radius: 14px;
+  }
+  .deco--surface { background: var(--surface); box-shadow: 0 4px 14px rgba(37,37,33,.07); }
+  .deco--plain   { background: var(--bg); border: 1px solid rgba(122,140,110,.18); }
+  .deco--dark    { background: var(--graphite); }
+  .deco--dark h2, .deco--dark p { color: #F2EFE9; }
+
+  .deco h2 { font-size: 1.5rem; color: var(--graphite); margin-bottom: 12px; text-align: center; }
+  .deco p  { color: var(--text); line-height: 1.65; text-align: center; max-width: 460px; margin: 0 auto; }
+  .label { display:inline-block; background: var(--sage); color:#fff; font-size:.75rem; letter-spacing:.08em; text-transform:uppercase; padding:5px 12px; border-radius:6px; margin-bottom:14px; }
+  .wrap { max-width: 760px; margin: 0 auto; }
+
+  /* Угловая веточка */
+  .corner {
+    position: absolute;
+    width: 130px;
+    height: 130px;
+    color: var(--sage);
+    opacity: .5;
+    pointer-events: none;
+  }
+  .corner--tl { top: 0; left: 0; }
+  .corner--tr { top: 0; right: 0; transform: scaleX(-1); }
+  .corner--bl { bottom: 0; left: 0; transform: scaleY(-1); }
+  .corner--br { bottom: 0; right: 0; transform: scale(-1,-1); }
+
+  .corner--dark { color: #B9C6AC; opacity: .35; }
+  .corner--big { width: 180px; height: 180px; }
+  .corner--soft { opacity: .3; }
+</style>
+</head>
+<body>
+  <div class="page-head">
+    <h1>Декоративные веточки по углам секций</h1>
+    <p>Не сплошной фон, а акцент в углах. Один и тот же SVG зеркалится в нужный угол.</p>
+  </div>
+
+  <!-- определение веточки один раз -->
+  <svg width="0" height="0" style="position:absolute">
+    <symbol id="sprig" viewBox="0 0 130 130">
+      <g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round">
+        <path d="M6 6 C 30 22, 48 44, 60 78 C 66 96, 70 110, 72 124"/>
+      </g>
+      <g fill="currentColor">
+        <path d="M22 24 C 8 20, 2 34, 16 40 C 24 36, 26 28, 22 24 Z"/>
+        <path d="M30 30 C 42 16, 58 18, 52 34 C 44 40, 34 38, 30 30 Z"/>
+        <path d="M40 56 C 26 52, 20 66, 34 72 C 42 68, 44 60, 40 56 Z"/>
+        <path d="M50 60 C 64 46, 80 50, 72 66 C 64 70, 54 68, 50 60 Z"/>
+        <path d="M58 92 C 44 88, 38 102, 52 108 C 60 104, 62 96, 58 92 Z"/>
+      </g>
+    </symbol>
+  </svg>
+
+  <div class="wrap"><span class="label">Все 4 угла — лёгкие</span></div>
+  <section class="deco deco--surface">
+    <svg class="corner corner--tl"><use href="#sprig"/></svg>
+    <svg class="corner corner--tr"><use href="#sprig"/></svg>
+    <svg class="corner corner--bl"><use href="#sprig"/></svg>
+    <svg class="corner corner--br"><use href="#sprig"/></svg>
+    <h2>О Романе</h2>
+    <p>Веточки во всех четырёх углах создают рамку-обрамление. Подходит для важных, «парадных» секций — hero, блок сертификатов, цитата.</p>
+  </section>
+
+  <div class="wrap"><span class="label">Только два угла (по диагонали)</span></div>
+  <section class="deco deco--plain">
+    <svg class="corner corner--tl corner--big"><use href="#sprig"/></svg>
+    <svg class="corner corner--br corner--big"><use href="#sprig"/></svg>
+    <h2>Сертификаты и дипломы</h2>
+    <p>Крупнее и только по диагонали (верх-лево + низ-право). Спокойнее, чем все четыре угла, и выглядит более современно. Хорошо для секций со светлым фоном.</p>
+  </section>
+
+  <div class="wrap"><span class="label">На тёмном фоне (футер / акцентная секция)</span></div>
+  <section class="deco deco--dark">
+    <svg class="corner corner--tr corner--dark corner--big"><use href="#sprig"/></svg>
+    <svg class="corner corner--bl corner--dark corner--big"><use href="#sprig"/></svg>
+    <h2>Запишитесь на сеанс</h2>
+    <p>На графитовом фоне веточки светлые и приглушённые. Даёт «глубину» CTA-блоку или футеру, не перетягивая внимание с кнопки.</p>
+  </section>
+
+  <div class="wrap"><span class="label">Один угол — минимализм</span></div>
+  <section class="deco deco--surface">
+    <svg class="corner corner--br corner--soft corner--big"><use href="#sprig"/></svg>
+    <h2>Цитата / небольшой блок</h2>
+    <p>Одна веточка в нижнем углу. Самый сдержанный вариант — лёгкий штрих, который оживляет блок, но почти не заметен.</p>
+  </section>
+</body>
+</html>

@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Ваучер — Massage DAO</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Montserrat:wght@300;400;600&display=swap" rel="stylesheet">
+
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            background-color: #fff;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+
+        .voucher-card {
+            width: 148mm;
+            height: 105mm;
+            position: relative;
+            background-color: #f4f4f4;
+            overflow: hidden;
+            box-sizing: border-box;
+        }
+
+        .bg-photo {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            z-index: 0;
+            background-image: url('bg.jpg');
+            background-size: cover;
+            background-position: center;
+        }
+
+        .overlay {
+            position: absolute;
+            top: 0; left: 0; right: 0; bottom: 0;
+            background-color: rgba(253, 251, 247, 0.55);
+            z-index: 1;
+        }
+
+        .frame {
+            position: absolute;
+            top: 6mm; left: 6mm; right: 6mm; bottom: 6mm;
+            border: 1px solid #556b2f;
+            opacity: 0.7;
+            z-index: 2;
+            pointer-events: none;
+        }
+
+        .content {
+            position: relative;
+            z-index: 3;
+            height: 100%;
+            padding: 10mm;
+            box-sizing: border-box;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            text-align: center;
+        }
+
+        h1 {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 26pt;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            color: #2F3E32;
+            margin: 0;
+        }
+
+        .subtitle {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 8pt;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            color: #556b2f;
+            margin-top: 5px;
+            font-weight: 600;
+        }
+
+        .main-info {
+            display: flex;
+            flex-direction: column;
+            gap: 5px;
+        }
+
+        .label {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 8pt;
+            color: #666;
+            text-transform: uppercase;
+        }
+
+        .name {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 24pt;
+            font-weight: 700;
+            color: #1a1a1a;
+            border-bottom: 1px solid rgba(0,0,0,0.1);
+            display: inline-block;
+            padding-bottom: 2px;
+            margin: 0 auto;
+            min-width: 200px;
+            min-height: 30pt;
+        }
+
+        .service {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 18pt;
+            font-style: italic;
+            font-weight: 600;
+            color: #3e4a3d;
+            margin-top: 5px;
+        }
+
+        .validity {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 8pt;
+            color: #777;
+            margin-top: 8px;
+        }
+
+        .footer {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-family: 'Montserrat', sans-serif;
+            font-size: 9pt;
+            color: #333;
+            border-top: 1px solid rgba(85, 107, 47, 0.2);
+            padding-top: 10px;
+        }
+
+        .contact-item {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+        }
+
+        .icons {
+            display: flex;
+            gap: 5px;
+            color: #556b2f;
+            font-size: 11pt;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="voucher-card">
+        <div class="bg-photo"></div>
+        <div class="overlay"></div>
+        <div class="frame"></div>
+
+        <div class="content">
+            <div>
+                <h1>Подарочный ваучер</h1>
+                <div class="subtitle">Massage DAO</div>
+            </div>
+
+            <div class="main-info">
+                <div>
+                    <div class="label">Для</div>
+                    <div class="name"></div>
+                </div>
+                <div class="service">Один час любого массажа</div>
+                <div class="validity">Действителен до:</div>
+            </div>
+
+            <div class="footer">
+                <div class="contact-item">
+                    <i class="fab fa-instagram" style="color: #556b2f;"></i>
+                    <strong>massage.dao</strong>
+                </div>
+                <div class="contact-item">
+                    <div class="icons">
+                        <i class="fab fa-viber"></i>
+                        <i class="fab fa-whatsapp"></i>
+                        <i class="fab fa-telegram"></i>
+                    </div>
+                    <strong>+359 88 28 28 401 Роман</strong>
+                </div>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>
