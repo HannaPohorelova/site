@@ -1,0 +1,650 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Massage Dao — Массаж в Софии | Роман Ангелис, профессиональный массажист</title>
+  <meta name="description" content="Профессиональный массаж в Софии. Классический, тайский, висцеральный, спортивный, огненный массаж и энергокоррекция. Запишитесь через мессенджер.">
+  <meta property="og:title" content="Massage Dao — Массаж в Софии">
+  <meta property="og:description" content="Профессиональный массаж для восстановления тела и внутренней гармонии. 7 лет опыта. Запись через WhatsApp, Viber, Telegram.">
+  <meta property="og:type" content="website">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ========== NAVIGATION ========== -->
+  <nav class="nav" id="nav">
+    <div class="container nav__inner">
+      <a href="index.html" class="nav__logo">Massage Dao</a>
+
+      <!-- Desktop Menu -->
+      <ul class="nav__menu" id="navMenu">
+        <li><a href="#services" class="nav__link">Услуги</a></li>
+        <li><a href="about.html" class="nav__link">Обо мне</a></li>
+        <li><a href="certificates.html" class="nav__link">Сертификаты</a></li>
+        <li><a href="blog.html" class="nav__link">Блог</a></li>
+        <li><a href="contacts.html" class="nav__link">Контакты</a></li>
+      </ul>
+
+      <div class="nav__actions">
+        <div class="nav__lang">
+          <span class="nav__lang-item nav__lang-item--active">RU</span>
+          <span class="nav__lang-item">EN</span>
+          <span class="nav__lang-item">BG</span>
+        </div>
+        <a href="https://t.me/massage_bg_sofia" class="btn btn-primary nav__cta" target="_blank" rel="noopener">Записаться</a>
+      </div>
+
+      <button class="nav__toggle" id="navToggle" aria-label="Открыть меню">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+
+    <!-- Mobile Menu Drawer -->
+    <ul class="nav__menu--mobile" id="navMenuMobile">
+      <li><a href="#services" class="nav__link">Услуги</a></li>
+      <li><a href="about.html" class="nav__link">Обо мне</a></li>
+      <li><a href="certificates.html" class="nav__link">Сертификаты</a></li>
+      <li><a href="blog.html" class="nav__link">Блог</a></li>
+      <li><a href="contacts.html" class="nav__link">Контакты</a></li>
+      <li><a href="https://t.me/massage_bg_sofia" class="btn btn-primary nav__cta" target="_blank" rel="noopener">Записаться</a></li>
+    </ul>
+
+    <!-- Overlay -->
+    <div class="nav__overlay" id="navOverlay"></div>
+  </nav>
+
+  <!-- ========== HERO ========== -->
+  <section class="hero hero--photo" id="hero">
+    <div class="hero__photo" aria-hidden="true">
+      <img src="assets/img/hero.webp" alt="" width="1196" height="897">
+    </div>
+    <div class="hero__pattern"></div>
+    <div class="hero__bg-shapes">
+      <div class="hero__shape hero__shape--1"></div>
+      <div class="hero__shape hero__shape--2"></div>
+      <div class="hero__shape hero__shape--3"></div>
+    </div>
+    <div class="container hero__content">
+      <h1 class="hero__title">Массаж в Софии<br>для восстановления <em>тела</em><br>и внутренней <em>гармонии</em></h1>
+      <p class="hero__subtitle">Запишитесь на сеанс в удобном мессенджере</p>
+      <div class="hero__actions">
+        <a href="https://wa.me/359882828401?text=Здравствуйте!%20Хочу%20записаться%20на%20массаж" class="btn btn-messenger btn-messenger--whatsapp" target="_blank" rel="noopener">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21l1.65-3.8a9 9 0 1 1 3.4 2.9L3 21"/></svg>
+          WhatsApp
+        </a>
+        <a href="viber://chat?number=%2B359882828401" class="btn btn-messenger btn-messenger--viber" target="_blank" rel="noopener">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12c0-4.97 4.03-9 9-9h2c4.97 0 9 4.03 9 9v0c0 4.97-4.03 9-9 9h-2c-1.47 0-2.85-.35-4.08-.97L2 22l1.97-4.92A8.96 8.96 0 0 1 2 12Z"/></svg>
+          Viber
+        </a>
+        <a href="https://t.me/massage_bg_sofia" class="btn btn-messenger btn-messenger--telegram" target="_blank" rel="noopener">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m22 2-7 20-4-9-9-4 20-7Z"/><path d="M22 2 11 13"/></svg>
+          Telegram
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== ABOUT ========== -->
+  <section class="about section-padding" id="about">
+    <div class="container about__grid">
+      <div class="about__photo-wrapper fade-in">
+        <img src="assets/img/Roman2.webp" alt="Роман — профессиональный массажист в Софии" class="about__photo" width="480" height="600" loading="lazy">
+      </div>
+      <div class="about__body fade-in">
+        <h2 class="about__name">Роман Ангелис</h2>
+        <p class="about__role">Профессиональный массажист и телесный терапевт</p>
+        <div class="about__text">
+          <p>Телесная терапия для меня не работа, а призвание. За 7 лет практики я прошёл путь от классических техник до огненного массажа и энергокоррекции.</p>
+          <p>Мой подход — это не стандартный набор движений, а внимательная работа с вашим телом. Я чувствую, где зажим, где напряжение, и подбираю технику, которая даст результат именно вам.</p>
+          <p>Свободно говорю на русском и английском, хорошо понимаю болгарский. Принимаю в уютном кабинете у метро Дружба в Софии.</p>
+        </div>
+        <a href="about.html" class="btn btn-outline">Подробнее обо мне</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== SERVICES ========== -->
+  <section class="services section-padding" id="services">
+    <div class="container">
+      <div class="services__header fade-in">
+        <span class="section-label">Услуги</span>
+        <h2 class="section-title">12 техник для вашего тела</h2>
+        <p class="section-subtitle">Каждый сеанс подбирается индивидуально. Стоимость уточняйте в мессенджере.</p>
+      </div>
+      <div class="services__grid">
+
+        <!-- 1. Классический массаж -->
+        <div class="service-card fade-in">
+          <a href="services.html#klassicheskiy-massazh" class="service-card__overlay" aria-label="Подробнее о классическом массаже"></a>
+          <div class="service-card__icon">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M18 11V6a2 2 0 0 0-2-2a2 2 0 0 0-2 2"/><path d="M14 10V4a2 2 0 0 0-2-2a2 2 0 0 0-2 2v2"/><path d="M10 10.5V6a2 2 0 0 0-2-2a2 2 0 0 0-2 2v8"/><path d="M18 8a2 2 0 1 1 4 0v6a8 8 0 0 1-8 8h-2c-2.8 0-4.5-.86-5.99-2.34l-3.6-3.6a2 2 0 0 1 2.83-2.82L7 16"/></svg>
+          </div>
+          <h3 class="service-card__title">Классический массаж</h3>
+          <p class="service-card__desc">Базовая техника для расслабления мышц, улучшения кровообращения и общего тонуса организма.</p>
+          <a href="https://wa.me/359882828401?text=Здравствуйте!%20Хочу%20записаться%20на%20классический%20массаж" class="service-card__link" target="_blank" rel="noopener">
+            Уточнить стоимость
+          </a>
+        </div>
+
+        <!-- 2. Тайский массаж -->
+        <div class="service-card fade-in">
+          <a href="services.html#tayskiy-massazh" class="service-card__overlay" aria-label="Подробнее о тайском массаже"></a>
+          <div class="service-card__icon">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 22V4c0-.5.2-1 .6-1.4C5 2.2 5.5 2 6 2h12c.5 0 1 .2 1.4.6.4.4.6.9.6 1.4v18"/><path d="M12 6v6"/><path d="M9 9h6"/><circle cx="12" cy="16" r="2"/></svg>
+          </div>
+          <h3 class="service-card__title">Тайский массаж</h3>
+          <p class="service-card__desc">Глубокая проработка тела через растяжки, давление и йога-элементы. Восстанавливает гибкость и энергию.</p>
+          <a href="https://wa.me/359882828401?text=Здравствуйте!%20Хочу%20записаться%20на%20тайский%20массаж" class="service-card__link" target="_blank" rel="noopener">
+            Уточнить стоимость
+          </a>
+        </div>
+
+        <!-- 3. Висцеральный массаж -->
+        <div class="service-card fade-in">
+          <a href="services.html#vistseralnyy-massazh" class="service-card__overlay" aria-label="Подробнее о висцеральном массаже"></a>
+          <div class="service-card__icon">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></svg>
+          </div>
+          <h3 class="service-card__title">Висцеральный массаж</h3>
+          <p class="service-card__desc">Мягкая работа с внутренними органами через переднюю стенку живота. Улучшает пищеварение и самочувствие.</p>
+          <a href="https://wa.me/359882828401?text=Здравствуйте!%20Хочу%20записаться%20на%20висцеральный%20массаж" class="service-card__link" target="_blank" rel="noopener">
+            Уточнить стоимость
+          </a>
+        </div>
+
+        <!-- 4. Медовый массаж -->
+        <div class="service-card fade-in">
+          <a href="services.html#medovyy-massazh" class="service-card__overlay" aria-label="Подробнее о медовом массаже"></a>
+          <div class="service-card__icon">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M7 16.3c2.2 0 4-1.83 4-4.05 0-1.16-.57-2.26-1.71-3.19S7.29 6.75 7 5.3c-.29 1.45-1.14 2.84-2.29 3.76S3 11.1 3 12.25c0 2.22 1.8 4.05 4 4.05z"/><path d="M12.56 14.06c1.32 0 2.44-1.1 2.44-2.43 0-.7-.34-1.36-1.03-1.92-.48-.39-.84-.86-1-1.39-.17.53-.52 1-1 1.39-.7.56-1.04 1.22-1.04 1.92 0 1.34 1.1 2.43 2.44 2.43z"/><path d="M17 16.3c2.2 0 4-1.83 4-4.05 0-1.16-.57-2.26-1.71-3.19S17.29 6.75 17 5.3c-.29 1.45-1.14 2.84-2.29 3.76S13 11.1 13 12.25c0 2.22 1.8 4.05 4 4.05z"/><path d="M2 20h20"/></svg>
+          </div>
+          <h3 class="service-card__title">Медовый массаж</h3>
+          <p class="service-card__desc">Детокс-эффект через натуральный мёд. Выводит токсины, улучшает состояние кожи и снимает отёчность.</p>
+          <a href="https://wa.me/359882828401?text=Здравствуйте!%20Хочу%20записаться%20на%20медовый%20массаж" class="service-card__link" target="_blank" rel="noopener">
+            Уточнить стоимость
+          </a>
+        </div>
+
+        <!-- 5. Спортивный массаж -->
+        <div class="service-card fade-in">
+          <a href="services.html#sportivnyy-massazh" class="service-card__overlay" aria-label="Подробнее о спортивном массаже"></a>
+          <div class="service-card__icon">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M14.4 14.4 9.6 9.6"/><path d="M18.657 21.485a2 2 0 1 1-2.829-2.828l-1.767-1.768a2 2 0 1 1-2.829-2.829l-1.767-1.767a2 2 0 1 1-2.829-2.829L2.879 5.707a2 2 0 0 1 2.828-2.828l3.758 3.757a2 2 0 1 1 2.828 2.829l1.768 1.767a2 2 0 1 1 2.828 2.829l1.768 1.767a2 2 0 0 1 0 2.828Z"/></svg>
+          </div>
+          <h3 class="service-card__title">Спортивный массаж</h3>
+          <p class="service-card__desc">Глубокая проработка мышц для спортсменов. Ускоряет восстановление, снимает крепатуру и предотвращает травмы.</p>
+          <a href="https://wa.me/359882828401?text=Здравствуйте!%20Хочу%20записаться%20на%20спортивный%20массаж" class="service-card__link" target="_blank" rel="noopener">
+            Уточнить стоимость
+          </a>
+        </div>
+
+        <!-- 6. Аппаратный массаж -->
+        <div class="service-card fade-in">
+          <a href="services.html#apparatnyy-massazh" class="service-card__overlay" aria-label="Подробнее об аппаратном массаже"></a>
+          <div class="service-card__icon">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="2"/><rect x="9" y="9" width="6" height="6"/><path d="M15 2v2"/><path d="M15 20v2"/><path d="M2 15h2"/><path d="M2 9h2"/><path d="M20 15h2"/><path d="M20 9h2"/><path d="M9 2v2"/><path d="M9 20v2"/></svg>
+          </div>
+          <h3 class="service-card__title">Аппаратный массаж</h3>
+          <p class="service-card__desc">Современные аппаратные методики для проработки глубоких мышечных слоёв и коррекции фигуры.</p>
+          <a href="https://wa.me/359882828401?text=Здравствуйте!%20Хочу%20записаться%20на%20аппаратный%20массаж" class="service-card__link" target="_blank" rel="noopener">
+            Уточнить стоимость
+          </a>
+        </div>
+
+        <!-- 7. Огненный массаж -->
+        <div class="service-card fade-in">
+          <a href="services.html#ognennyy-massazh" class="service-card__overlay" aria-label="Подробнее об огненном массаже"></a>
+          <div class="service-card__icon">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.072-2.143-.224-4.054 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.153.433-2.294 1-3a2.5 2.5 0 0 0 2.5 2.5z"/></svg>
+          </div>
+          <h3 class="service-card__title">Огненный массаж</h3>
+          <p class="service-card__desc">Уникальная техника с использованием огня. Глубокое прогревание тканей, мощный терапевтический эффект.</p>
+          <a href="https://wa.me/359882828401?text=Здравствуйте!%20Хочу%20записаться%20на%20огненный%20массаж" class="service-card__link" target="_blank" rel="noopener">
+            Уточнить стоимость
+          </a>
+        </div>
+
+        <!-- 8. Баночный массаж -->
+        <div class="service-card fade-in">
+          <a href="services.html#banochnyy-massazh" class="service-card__overlay" aria-label="Подробнее о баночном массаже"></a>
+          <div class="service-card__icon">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="4"/></svg>
+          </div>
+          <h3 class="service-card__title">Баночный массаж</h3>
+          <p class="service-card__desc">Вакуумное воздействие для улучшения лимфотока, снятия мышечных спазмов и борьбы с целлюлитом.</p>
+          <a href="https://wa.me/359882828401?text=Здравствуйте!%20Хочу%20записаться%20на%20баночный%20массаж" class="service-card__link" target="_blank" rel="noopener">
+            Уточнить стоимость
+          </a>
+        </div>
+
+        <!-- 9. Гуа-ша -->
+        <div class="service-card fade-in">
+          <a href="services.html#gua-sha" class="service-card__overlay" aria-label="Подробнее о технике Гуа-ша"></a>
+          <div class="service-card__icon">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h12l4 6-10 13L2 9Z"/><path d="M11 3 8 9l4 13 4-13-3-6"/><path d="M2 9h20"/></svg>
+          </div>
+          <h3 class="service-card__title">Гуа-ша</h3>
+          <p class="service-card__desc">Древняя китайская техника скребкового массажа. Устраняет застои, улучшает микроциркуляцию и тонус кожи.</p>
+          <a href="https://wa.me/359882828401?text=Здравствуйте!%20Хочу%20записаться%20на%20гуа-ша" class="service-card__link" target="_blank" rel="noopener">
+            Уточнить стоимость
+          </a>
+        </div>
+
+        <!-- 10. Энергокоррекция -->
+        <div class="service-card fade-in">
+          <a href="services.html#energokorrektsiya" class="service-card__overlay" aria-label="Подробнее об энергокоррекции"></a>
+          <div class="service-card__icon">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M9.937 15.5A2 2 0 0 0 8.5 14.063l-6.135-1.582a.5.5 0 0 1 0-.962L8.5 9.936A2 2 0 0 0 9.937 8.5l1.582-6.135a.5.5 0 0 1 .963 0L14.063 8.5A2 2 0 0 0 15.5 9.937l6.135 1.581a.5.5 0 0 1 0 .964L15.5 14.063a2 2 0 0 0-1.437 1.437l-1.582 6.135a.5.5 0 0 1-.963 0z"/></svg>
+          </div>
+          <h3 class="service-card__title">Энергокоррекция</h3>
+          <p class="service-card__desc">Работа с энергетическими центрами тела. Восстанавливает баланс, снимает эмоциональные блоки и усталость.</p>
+          <a href="https://wa.me/359882828401?text=Здравствуйте!%20Хочу%20записаться%20на%20энергокоррекцию" class="service-card__link" target="_blank" rel="noopener">
+            Уточнить стоимость
+          </a>
+        </div>
+
+        <!-- 11. Психосоматика -->
+        <div class="service-card fade-in">
+          <a href="services.html#psihosomatika" class="service-card__overlay" aria-label="Подробнее о психосоматической терапии"></a>
+          <div class="service-card__icon">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5a3 3 0 1 0-5.997.125 4 4 0 0 0-2.526 5.77 4 4 0 0 0 .556 6.588A4 4 0 1 0 12 18Z"/><path d="M12 5a3 3 0 1 1 5.997.125 4 4 0 0 1 2.526 5.77 4 4 0 0 1-.556 6.588A4 4 0 1 1 12 18Z"/><path d="M15 13a4.5 4.5 0 0 1-3-4 4.5 4.5 0 0 1-3 4"/><path d="M12 18v4"/></svg>
+          </div>
+          <h3 class="service-card__title">Психосоматика</h3>
+          <p class="service-card__desc">Телесная терапия, направленная на высвобождение эмоций, зажатых в теле. Работа с психосоматическими причинами боли.</p>
+          <a href="https://wa.me/359882828401?text=Здравствуйте!%20Хочу%20записаться%20на%20сеанс%20по%20психосоматике" class="service-card__link" target="_blank" rel="noopener">
+            Уточнить стоимость
+          </a>
+        </div>
+
+        <!-- 12. Детский массаж -->
+        <div class="service-card fade-in">
+          <a href="services.html#detskiy-massazh" class="service-card__overlay" aria-label="Подробнее о детском массаже"></a>
+          <div class="service-card__icon">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M9 12h.01"/><path d="M15 12h.01"/><path d="M10 16c.5.3 1.2.5 2 .5s1.5-.2 2-.5"/><path d="M19 6.3a9 9 0 0 1 1.8 3.9 2 2 0 0 1 0 3.6 9 9 0 0 1-17.6 0 2 2 0 0 1 0-3.6A9 9 0 0 1 12 3c2 0 3.5 1.1 3.5 2.5s-.9 2.5-2 2.5c-.8 0-1.5-.4-1.5-1"/></svg>
+          </div>
+          <h3 class="service-card__title">Детский массаж</h3>
+          <p class="service-card__desc">Мягкая оздоровительная техника для детей. Укрепляет мышечный тонус, улучшает сон и аппетит, поддерживает гармоничное развитие.</p>
+          <a href="https://wa.me/359882828401?text=Здравствуйте!%20Хочу%20записаться%20на%20детский%20массаж" class="service-card__link" target="_blank" rel="noopener">
+            Уточнить стоимость
+          </a>
+        </div>
+
+      </div>
+      <div class="services__cta fade-in" style="text-align: center; margin-top: var(--sp-6);">
+        <a href="services.html" class="btn btn-outline">Все услуги подробнее</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== HOW TO BOOK (STEPS) ========== -->
+  <section class="steps section-padding" id="steps">
+    <div class="container">
+      <div class="steps__header fade-in" style="text-align: center; margin-bottom: var(--sp-7);">
+        <span class="section-label">Как записаться</span>
+        <h2 class="section-title">Три простых шага</h2>
+      </div>
+      <div class="steps__grid">
+        
+        <div class="step fade-in">
+          <div class="step__number">1</div>
+          <div class="steps__icon" style="margin-bottom: var(--sp-3); color: var(--sage); display: flex; justify-content: center;">
+            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+          </div>
+          <h3 class="step__title">Выберите технику</h3>
+          <p class="step__desc">Посмотрите список услуг и выберите то, что подходит вам. Не уверены? Роман подберёт оптимальный вариант.</p>
+        </div>
+
+        <div class="step fade-in">
+          <div class="step__number">2</div>
+          <div class="steps__icon" style="margin-bottom: var(--sp-3); color: var(--sage); display: flex; justify-content: center;">
+            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg>
+          </div>
+          <h3 class="step__title">Напишите в мессенджер</h3>
+          <p class="step__desc">WhatsApp, Viber или Telegram — выберите удобный. Роман ответит лично и согласует время.</p>
+        </div>
+
+        <div class="step fade-in">
+          <div class="step__number">3</div>
+          <div class="steps__icon" style="margin-bottom: var(--sp-3); color: var(--sage); display: flex; justify-content: center;">
+            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M8 2v4"/><path d="M16 2v4"/><rect width="18" height="18" x="3" y="4" rx="2"/><path d="M3 10h18"/><path d="m9 16 2 2 4-4"/></svg>
+          </div>
+          <h3 class="step__title">Приходите на сеанс</h3>
+          <p class="step__desc">Кабинет рядом с метро Дружба. Возьмите с собой только хорошее настроение — всё остальное уже есть.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== CERTIFICATES ========== -->
+  <section class="certificates section-padding" id="certificates">
+    <div class="container certificates__grid">
+      <div class="certificates__mockup fade-in">
+        <img src="assets/img/gift_certificate.webp" alt="Подарочный сертификат Massage Dao на массаж в Софии" loading="lazy" width="1680" height="1191" style="width: 100%; height: auto; border-radius: var(--radius-lg); box-shadow: var(--shadow-lg);">
+      </div>
+      <div class="certificates__body fade-in">
+        <span class="section-label">Сертификаты</span>
+        <h2 class="section-title">Подарите заботу о теле</h2>
+        <p>Идеальный подарок для тех, кто вам дорог. Сертификат на массаж — это забота, которую можно ощутить.</p>
+        <ul class="certificates__list">
+          <li>
+            <strong>Цифровой</strong> — получите PDF версию сертификата на e-mail или мессенджер мгновенно
+          </li>
+          <li>
+            <strong>Физический</strong> — красивая открытка с ручным оформлением в крафт-конверте
+          </li>
+        </ul>
+        <a href="certificates.html" class="btn btn-primary" style="margin-top: var(--sp-4);">Подробнее о сертификатах</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== BLOG PREVIEW ========== -->
+  <section class="blog-preview section-padding" id="blog">
+    <div class="container">
+      <div class="blog-preview__header fade-in">
+        <div>
+          <span class="section-label">Блог</span>
+          <h2 class="section-title">Полезное от мастера</h2>
+        </div>
+        <a href="blog.html" class="btn btn-outline" style="padding: 0.55rem 1.25rem; font-size: 0.8125rem;">Перейти в блог</a>
+      </div>
+      <div class="blog-preview__grid">
+
+        <article class="blog-card fade-in">
+          <div class="blog-card__image">
+            <div class="media-placeholder media-placeholder--16-10" role="img" aria-label="Как подготовиться к первому сеансу массажа"></div>
+          </div>
+          <div class="blog-card__body">
+            <time class="blog-card__date">28 мая 2026</time>
+            <h3 class="blog-card__title"><a href="blog-post.html">Как подготовиться к первому сеансу массажа</a></h3>
+            <p class="blog-card__excerpt">Что взять с собой, что поесть перед массажем и какие ожидания стоит отпустить — простые советы для комфортного первого визита.</p>
+            <a href="blog-post.html" class="blog-card__read-more">Читать далее</a>
+          </div>
+        </article>
+
+        <article class="blog-card fade-in">
+          <div class="blog-card__image">
+            <div class="media-placeholder media-placeholder--16-10" role="img" aria-label="Почему болит спина: 5 причин"></div>
+          </div>
+          <div class="blog-card__body">
+            <time class="blog-card__date">20 мая 2026</time>
+            <h3 class="blog-card__title"><a href="blog-post.html">Почему болит спина: 5 причин, о которых вы не думали</a></h3>
+            <p class="blog-card__excerpt">Боль в спине — не всегда про позвоночник. Разбираемся, какие привычки и эмоции могут быть настоящей причиной.</p>
+            <a href="blog-post.html" class="blog-card__read-more">Читать далее</a>
+          </div>
+        </article>
+
+        <article class="blog-card fade-in">
+          <div class="blog-card__image">
+            <div class="media-placeholder media-placeholder--16-10" role="img" aria-label="Какой массаж выбрать: гид по 12 техникам"></div>
+          </div>
+          <div class="blog-card__body">
+            <time class="blog-card__date">12 мая 2026</time>
+            <h3 class="blog-card__title"><a href="blog-post.html">Какой массаж выбрать: гид по 12 техникам</a></h3>
+            <p class="blog-card__excerpt">Классический или тайский? Баночный или гуа-ша? Разбираем каждую технику — кому подходит и чего ожидать.</p>
+            <a href="blog-post.html" class="blog-card__read-more">Читать далее</a>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== REVIEWS ========== -->
+  <section class="reviews section-padding" id="reviews">
+    <div class="container">
+      <div class="reviews__header fade-in">
+        <span class="section-label">Отзывы</span>
+        <h2 class="section-title">Что говорят клиенты</h2>
+        <p class="section-subtitle">Реальные отзывы людей, доверивших своё тело мастеру Роману.</p>
+      </div>
+      <div class="reviews__grid">
+
+        <div class="review-card fade-in">
+          <p class="review-card__quote">«Сегодня была на массаже. Пока трудно собраться с мыслями и чувствами. Забытое ощущение здорового и сильного тела. Новое ощущение уважения к своему телу. Неведомое мне ранее чувство глубокого расслабления и исцеления. Благодарность, уважение и любовь к Мастеру, который совершил это Чудо. Рекомендую. И, конечно, буду приходить. Благодарю.»</p>
+          <div class="review-card__footer">
+            <span class="review-card__author">Надежда Гуджева</span>
+            <span class="review-card__source">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+              Facebook
+            </span>
+          </div>
+        </div>
+
+        <div class="review-card fade-in">
+          <p class="review-card__quote">«Роман — волшебник! Делала тайский массаж, ушла совершенно другим человеком. Профессионал с большой буквы. Рекомендую всем!»</p>
+          <div class="review-card__footer">
+            <span class="review-card__author">Мария С.</span>
+            <span class="review-card__source">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/></svg>
+              Instagram
+            </span>
+          </div>
+        </div>
+
+        <div class="review-card fade-in">
+          <p class="review-card__quote">«Пришёл с жуткой болью в пояснице. Роман подобрал комбинацию техник, и за три сеанса я забыл о проблеме. Очень грамотный подход.»</p>
+          <div class="review-card__footer">
+            <span class="review-card__author">Дмитрий В.</span>
+            <span class="review-card__source">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m22 2-7 20-4-9-9-4 20-7Z"/><path d="M22 2 11 13"/></svg>
+              Telegram
+            </span>
+          </div>
+        </div>
+
+        <div class="review-card fade-in">
+          <p class="review-card__quote">«Рекомендую Романа как профессионала, внимательного и ответственного массажиста. Была у него на тайском массаже, который был очень интенсивный и длительный. Грамотный и знающий, дал много ценных советов. Осталась очень довольна его работой.»</p>
+          <div class="review-card__footer">
+            <span class="review-card__author">Janna Angelova</span>
+            <span class="review-card__source">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+              Facebook
+            </span>
+          </div>
+        </div>
+
+        <div class="review-card fade-in">
+          <p class="review-card__quote">«Водила ребёнка (8 лет) на массаж. Роман нашёл подход, малыш не испугался и даже просил прийти ещё. Редко такое бывает!»</p>
+          <div class="review-card__footer">
+            <span class="review-card__author">Ольга Н.</span>
+            <span class="review-card__source">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m22 2-7 20-4-9-9-4 20-7Z"/><path d="M22 2 11 13"/></svg>
+              Telegram
+            </span>
+          </div>
+        </div>
+
+        <div class="review-card fade-in">
+          <p class="review-card__quote">«Записалась на висцеральный массаж по рекомендации. Эффект ощутила сразу — лёгкость в животе и прилив энергии. Буду ходить регулярно.»</p>
+          <div class="review-card__footer">
+            <span class="review-card__author">Елена П.</span>
+            <span class="review-card__source">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/></svg>
+              Instagram
+            </span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FAQ ========== -->
+  <section class="faq section-padding" id="faq">
+    <div class="container">
+      <div class="section-header fade-in" style="text-align: center; margin-bottom: var(--sp-7);">
+        <span class="section-label">Вопросы</span>
+        <h2 class="section-title">Частые вопросы</h2>
+      </div>
+      <div class="faq__list">
+
+        <div class="faq__item fade-in">
+          <button class="faq__question" aria-expanded="false">
+            <span>Как записаться на массаж?</span>
+            <div class="faq__icon" aria-hidden="true"></div>
+          </button>
+          <div class="faq__answer">
+            <p>Напишите в любой удобный мессенджер: WhatsApp, Viber или Telegram. Роман ответит лично и согласует удобное время. Среднее время ответа — до 30 минут.</p>
+          </div>
+        </div>
+
+        <div class="faq__item fade-in">
+          <button class="faq__question" aria-expanded="false">
+            <span>Нужна ли специальная подготовка к сеансу?</span>
+            <div class="faq__icon" aria-hidden="true"></div>
+          </button>
+          <div class="faq__answer">
+            <p>Никакой специальной подготовки не нужно. Рекомендую не есть тяжёлую пищу за 1–2 часа до сеанса. Возьмите сменную одежду, если вам так удобнее. Всё необходимое — полотенца, масла, одноразовые простыни — уже есть в кабинете.</p>
+          </div>
+        </div>
+
+        <div class="faq__item fade-in">
+          <button class="faq__question" aria-expanded="false">
+            <span>Какой массаж выбрать, если я не уверен?</span>
+            <div class="faq__icon" aria-hidden="true"></div>
+          </button>
+          <div class="faq__answer">
+            <p>Напишите Роману и опишите свои ощущения — где болит, что беспокоит, чего хотите добиться. Он подберёт оптимальную технику или комбинацию техник индивидуально для вас.</p>
+          </div>
+        </div>
+
+        <div class="faq__item fade-in">
+          <button class="faq__question" aria-expanded="false">
+            <span>На каких языках говорит мастер?</span>
+            <div class="faq__icon" aria-hidden="true"></div>
+          </button>
+          <div class="faq__answer">
+            <p>Роман свободно говорит на русском, английском и болгарском. Вы можете писать и общаться на любом из этих языков.</p>
+          </div>
+        </div>
+
+        <div class="faq__item fade-in">
+          <button class="faq__question" aria-expanded="false">
+            <span>Как оплатить сеанс?</span>
+            <div class="faq__icon" aria-hidden="true"></div>
+          </button>
+          <div class="faq__answer">
+            <p>Оплата производится на месте — наличными или банковским переводом. Стоимость обсуждается при записи в мессенджере.</p>
+          </div>
+        </div>
+
+        <div class="faq__item fade-in">
+          <button class="faq__question" aria-expanded="false">
+            <span>Можно ли отменить или перенести запись?</span>
+            <div class="faq__icon" aria-hidden="true"></div>
+          </button>
+          <div class="faq__answer">
+            <p>Да, конечно. Просто напишите в мессенджер минимум за 4 часа до сеанса. Роман всегда идёт навстречу и подберёт другое удобное время.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer" id="footer">
+    <div class="container footer__grid">
+      <div class="footer__brand">
+        <a href="index.html" class="footer__logo">Massage Dao</a>
+        <p class="footer__desc">Профессиональный массаж в Софии для восстановления тела и внутренней гармонии</p>
+      </div>
+      <div class="footer__links">
+        <h4 class="footer__heading">Навигация</h4>
+        <ul>
+          <li><a href="services.html">Услуги</a></li>
+          <li><a href="about.html">Обо мне</a></li>
+          <li><a href="certificates.html">Сертификаты</a></li>
+          <li><a href="blog.html">Блог</a></li>
+          <li><a href="contacts.html">Контакты</a></li>
+        </ul>
+      </div>
+      <div class="footer__contact">
+        <h4 class="footer__heading">Контакты</h4>
+        <ul>
+          <li>
+            София, м. Дружба, бул. проф. Цветан Лазаров 602,<br>блок А, ап. 73, 13 этаж.
+          </li>
+          <li>
+            <a href="tel:+359882828401">+359 88 282 8401</a>
+          </li>
+        </ul>
+      </div>
+      <div class="footer__social">
+        <h4 class="footer__heading">Мессенджеры</h4>
+        <div class="footer__messengers">
+          <a href="https://wa.me/359882828401" target="_blank" rel="noopener" aria-label="WhatsApp">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21l1.65-3.8a9 9 0 1 1 3.4 2.9L3 21"/></svg>
+            WhatsApp
+          </a>
+          <a href="viber://chat?number=%2B359882828401" target="_blank" rel="noopener" aria-label="Viber">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12c0-4.97 4.03-9 9-9h2c4.97 0 9 4.03 9 9v0c0 4.97-4.03 9-9 9h-2c-1.47 0-2.85-.35-4.08-.97L2 22l1.97-4.92A8.96 8.96 0 0 1 2 12Z"/></svg>
+            Viber
+          </a>
+          <a href="https://t.me/massage_bg_sofia" target="_blank" rel="noopener" aria-label="Telegram">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m22 2-7 20-4-9-9-4 20-7Z"/><path d="M22 2 11 13"/></svg>
+            Telegram
+          </a>
+        </div>
+        <div class="footer__messengers" style="margin-top: var(--sp-2);">
+          <a href="https://www.instagram.com/massage.dao" target="_blank" rel="noopener" aria-label="Instagram">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/></svg>
+            Instagram
+          </a>
+          <a href="https://t.me/massage_dao" target="_blank" rel="noopener" aria-label="Telegram-канал">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 22h16a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2H8a2 2 0 0 0-2 2v16a2 2 0 0 1-2 2Zm0 0a2 2 0 0 1-2-2v-9c0-1.1.9-2 2-2h2"/></svg>
+            Канал
+          </a>
+        </div>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <div class="container footer__bottom-inner">
+        <p>&copy; 2026 Massage Dao. Все права защищены.</p>
+        <nav class="footer__legal" aria-label="Правовая информация">
+          <a href="privacy-policy.html">Политика конфиденциальности</a>
+          <a href="cookie-policy.html">Политика cookies</a>
+          <a href="legal-info.html">Правовая информация</a>
+        </nav>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ========== FLOATING MESSENGER WIDGET ========== -->
+  <div class="float-widget" id="floatWidget">
+    <div class="float-widget__panel">
+      <a href="https://wa.me/359882828401" class="float-widget__option float-widget__option--whatsapp" target="_blank" rel="noopener" aria-label="WhatsApp">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21l1.65-3.8a9 9 0 1 1 3.4 2.9L3 21"/></svg>
+        <span>WhatsApp</span>
+      </a>
+      <a href="viber://chat?number=%2B359882828401" class="float-widget__option float-widget__option--viber" target="_blank" rel="noopener" aria-label="Viber">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12c0-4.97 4.03-9 9-9h2c4.97 0 9 4.03 9 9v0c0 4.97-4.03 9-9 9h-2c-1.47 0-2.85-.35-4.08-.97L2 22l1.97-4.92A8.96 8.96 0 0 1 2 12Z"/></svg>
+        <span>Viber</span>
+      </a>
+      <a href="https://t.me/massage_bg_sofia" class="float-widget__option float-widget__option--telegram" target="_blank" rel="noopener" aria-label="Telegram">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m22 2-7 20-4-9-9-4 20-7Z"/><path d="M22 2 11 13"/></svg>
+        <span>Telegram</span>
+      </a>
+    </div>
+    <button class="float-widget__trigger" id="floatWidgetTrigger" aria-label="Написать в мессенджер">
+      <svg class="float-widget__icon-msg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg>
+      <svg class="float-widget__icon-close" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+    </button>
+  </div>
+
+  <!-- ========== SCROLL TO TOP ========== -->
+  <button class="scroll-top" id="scrollTop" aria-label="Наверх">
+    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="12" x2="12" y1="19" y2="5"/><path d="m5 12 7-7 7 7"/></svg>
+  </button>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

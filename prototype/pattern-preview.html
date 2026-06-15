@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Эскизы узоров фона — Massage Dao</title>
+<style>
+  :root {
+    --bg: #F7F4EF;
+    --surface: #EDEAE3;
+    --graphite: #252521;
+    --sage: #7A8C6E;
+    --terracotta: #B85E48;
+    --text: #2C2B27;
+    --muted: #8A8880;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: 'Segoe UI', system-ui, sans-serif;
+    color: var(--text);
+    background: var(--bg);
+  }
+  .page-head {
+    text-align: center;
+    padding: 40px 20px 10px;
+  }
+  .page-head h1 { font-size: 1.5rem; font-weight: 600; color: var(--graphite); }
+  .page-head p { color: var(--muted); margin-top: 8px; font-size: .95rem; }
+
+  .swatch {
+    min-height: 420px;
+    padding: 48px 24px;
+    border-top: 1px solid rgba(122,140,110,.18);
+  }
+  .swatch__label {
+    display: inline-block;
+    background: var(--sage);
+    color: #fff;
+    font-size: .8rem;
+    letter-spacing: .08em;
+    text-transform: uppercase;
+    padding: 6px 14px;
+    border-radius: 6px;
+    margin-bottom: 24px;
+  }
+  .swatch__demo {
+    max-width: 640px;
+    margin: 0 auto;
+    background: var(--surface);
+    border-radius: 10px;
+    padding: 28px 32px;
+    box-shadow: 0 4px 12px rgba(37,37,33,.08);
+  }
+  .swatch__demo h2 { font-size: 1.3rem; color: var(--graphite); margin-bottom: 10px; }
+  .swatch__demo p { color: var(--text); line-height: 1.6; }
+  .note { max-width: 640px; margin: 18px auto 0; color: var(--muted); font-size: .85rem; text-align: center; }
+
+  /* ── Вариант 1: Лоза (вьющийся стебель с листьями) ── */
+  .pattern-vine {
+    background-color: var(--bg);
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200' viewBox='0 0 200 200'%3E%3Cg fill='none' stroke='%237A8C6E' stroke-width='1.4' stroke-opacity='0.20'%3E%3Cpath d='M-10 100 C 30 60, 60 140, 100 100 S 170 60, 210 100'/%3E%3Cpath d='M100 100 C 140 140, 170 60, 210 100' /%3E%3C/g%3E%3Cg fill='%237A8C6E' fill-opacity='0.16'%3E%3Cpath d='M40 80 C 30 70, 30 55, 45 60 C 55 64, 52 78, 40 80 Z'/%3E%3Cpath d='M75 118 C 88 124, 100 120, 96 106 C 93 96, 78 100, 75 118 Z'/%3E%3Cpath d='M135 78 C 124 70, 124 55, 140 60 C 150 64, 147 78, 135 78 Z'/%3E%3Cpath d='M170 120 C 183 126, 195 122, 191 108 C 188 98, 173 102, 170 120 Z'/%3E%3C/g%3E%3C/svg%3E");
+    background-size: 200px 200px;
+  }
+
+  /* ── Вариант 2: Отдельные листья (разреженная россыпь) ── */
+  .pattern-leaves {
+    background-color: var(--bg);
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160' viewBox='0 0 160 160'%3E%3Cg fill='%237A8C6E' fill-opacity='0.15'%3E%3Cpath d='M40 30 C 24 34, 18 52, 30 64 C 42 52, 48 38, 40 30 Z'/%3E%3Cpath d='M118 60 C 134 56, 140 38, 128 26 C 116 38, 110 52, 118 60 Z'/%3E%3Cpath d='M70 110 C 54 114, 48 132, 60 144 C 72 132, 78 118, 70 110 Z'/%3E%3C/g%3E%3Cg fill='none' stroke='%237A8C6E' stroke-width='1' stroke-opacity='0.22'%3E%3Cpath d='M34 34 L 30 62'/%3E%3Cpath d='M124 30 L 120 58'/%3E%3Cpath d='M64 114 L 60 142'/%3E%3C/g%3E%3C/svg%3E");
+    background-size: 160px 160px;
+  }
+
+  /* ── Вариант 3: Ветви (пары листьев на тонкой ветке) ── */
+  .pattern-branch {
+    background-color: var(--bg);
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220' viewBox='0 0 220 220'%3E%3Cg fill='none' stroke='%237A8C6E' stroke-width='1.3' stroke-opacity='0.20'%3E%3Cpath d='M30 -10 C 50 50, 70 90, 70 160 S 60 210, 70 230'/%3E%3Cpath d='M150 0 C 170 60, 150 110, 170 170'/%3E%3C/g%3E%3Cg fill='%237A8C6E' fill-opacity='0.15'%3E%3Cpath d='M55 40 C 40 36, 34 50, 48 56 C 56 52, 58 44, 55 40 Z'/%3E%3Cpath d='M68 55 C 84 50, 92 62, 78 70 C 70 66, 67 60, 68 55 Z'/%3E%3Cpath d='M60 110 C 45 106, 39 120, 53 126 C 61 122, 63 114, 60 110 Z'/%3E%3Cpath d='M158 50 C 143 46, 137 60, 151 66 C 159 62, 161 54, 158 50 Z'/%3E%3Cpath d='M165 130 C 181 125, 189 137, 175 145 C 167 141, 164 135, 165 130 Z'/%3E%3C/g%3E%3C/svg%3E");
+    background-size: 220px 220px;
+  }
+</style>
+</head>
+<body>
+  <div class="page-head">
+    <h1>Эскизы фоновых узоров</h1>
+    <p>Цвет — шалфейный (--sage) с низкой прозрачностью. Поверх — карточка и текст для проверки читабельности.</p>
+  </div>
+
+  <section class="swatch pattern-vine">
+    <span class="swatch__label">Вариант 1 — Лоза</span>
+    <div class="swatch__demo">
+      <h2>Вьющийся стебель с листьями</h2>
+      <p>Плавная горизонтальная лоза с парой листьев. Создаёт ощущение движения и «потока», хорошо ложится широкими секциями. Самый «природный» и тёплый мотив.</p>
+    </div>
+    <p class="note">Плитка 200×200px. Линии тонкие, листья мягкие.</p>
+  </section>
+
+  <section class="swatch pattern-leaves">
+    <span class="swatch__label">Вариант 2 — Отдельные листья</span>
+    <div class="swatch__demo">
+      <h2>Разреженная россыпь</h2>
+      <p>Отдельные листочки с прожилкой, расставленные редко. Минималистично и спокойно — почти не отвлекает, читается как лёгкая фактура бумаги. Идеально под плотный текст.</p>
+    </div>
+    <p class="note">Плитка 160×160px. Самый ненавязчивый вариант.</p>
+  </section>
+
+  <section class="swatch pattern-branch">
+    <span class="swatch__label">Вариант 3 — Ветви</span>
+    <div class="swatch__demo">
+      <h2>Листья на тонкой ветке</h2>
+      <p>Вертикальные ветви с парами листьев. Даёт «глубину» и структуру, выглядит чуть более графично и дорого. Хорошо смотрится по краям/в футере или как акцент секции.</p>
+    </div>
+    <p class="note">Плитка 220×220px. Более выраженный, «графичный» мотив.</p>
+  </section>
+</body>
+</html>
